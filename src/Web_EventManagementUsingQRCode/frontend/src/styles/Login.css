@@ -1,0 +1,338 @@
+.login-main {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    padding: 60px 6%;
+    background: linear-gradient(
+        135deg, #eff6ff, #f8fafc
+    );
+}
+
+.login-box {
+    width: 440px;
+    max-width: 100%;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(15, 23, 42, 0.08);
+}
+
+.login-box .logo-main {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 32px;
+}
+
+.login-box h2 {
+    text-align: center;
+    color: #0f172a;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 28px;
+}
+
+.login-box .form-group {
+    margin-bottom: 20px;
+}
+
+.login-box .form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.login-box .form-group label i {
+    color: #2563eb;
+    margin-right: 8px;
+}
+
+.login-box .form-group input {
+    width: 100%;
+    height: 48px;
+    padding: 0 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: #1e293b;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.login-box .form-group input:focus {
+    background: #ffffff;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 0 25px;
+    font-size: 12px;
+}
+
+.login-options .remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #475569;
+    cursor: pointer;
+}
+
+.remember input {
+    width: 16px;
+    height: 16px;
+    accent-color: #2563eb;
+}
+
+.login-options a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.btn-login {
+    width: 100%;
+    min-height: 48px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(
+        135deg, #2563eb, #1d4ed8
+    );
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-login:hover:not(:disabled) {
+    background: #1e40af;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+.btn-login:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.btn-login i {
+    margin-right: 8px;
+}
+
+.register-text {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    margin: 25px 0 0;
+}
+
+.register-text a {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-text a:hover,
+.login-options a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .login-main {
+        flex-direction: column;
+        gap: 30px;
+        padding: 35px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        padding: 28px 22px;
+    }
+
+    .login-options {
+        flex-wrap: wrap;
+    }
+}
+
+/* TINH CHỈNH GIAO DIỆN ĐĂNG NHẬP */
+
+.login-main {
+    min-height: 560px;
+    padding: 36px 5%;
+    gap: 32px;
+    align-items: stretch;
+}
+
+.login-main .eq-auth-intro {
+    width: 460px;
+    padding: 32px;
+    border-radius: 18px;
+}
+
+.login-main .eq-auth-brand {
+    margin-bottom: 24px;
+}
+
+.login-main .eq-auth-intro h1 {
+    font-size: 32px;
+    line-height: 1.4;
+}
+
+.login-main .eq-auth-intro p {
+    margin-bottom: 22px;
+}
+
+.login-main .eq-auth-features {
+    gap: 12px;
+}
+
+.login-main .eq-auth-feature i {
+    width: 38px;
+    height: 38px;
+}
+
+.login-main .login-box {
+    width: 440px;
+    padding: 30px 36px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-main .login-box h2 {
+    font-size: 26px;
+    margin-bottom: 24px;
+}
+
+.login-main .login-box .logo-main {
+    width: 54px;
+    height: 54px;
+    margin-bottom: 16px;
+}
+
+@media (max-width: 900px) {
+    .login-main {
+        align-items: center;
+        gap: 24px;
+        padding: 24px 16px;
+    }
+}
+
+
+/* =========================================
+   AUTH INTRO - KHUNG GIỚI THIỆU ĐĂNG NHẬP
+========================================= */
+
+.login-main .eq-auth-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 460px;
+    min-height: 100%;
+    padding: 40px;
+    color: #ffffff;
+    background: linear-gradient(
+        145deg,
+        #1e40af,
+        #2563eb,
+        #3b82f6
+    );
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.18);
+}
+
+/* Logo và tên hệ thống */
+.login-main .eq-auth-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 30px;
+}
+
+.login-main .eq-auth-brand span {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 750;
+}
+
+/* Tiêu đề */
+.login-main .eq-auth-intro h1 {
+    margin: 0 0 18px;
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+
+/* Nội dung giới thiệu */
+.login-main .eq-auth-intro p {
+    margin: 0 0 28px;
+    color: #dbeafe;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Danh sách tính năng */
+.login-main .eq-auth-features {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Từng tính năng */
+.login-main .eq-auth-feature {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Icon */
+.login-main .eq-auth-feature i {
+    display: flex;
+    flex: 0 0 40px;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: #ffffff;
+    font-size: 19px;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 11px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .login-main .eq-auth-intro {
+        width: 100%;
+        max-width: 480px;
+        min-height: auto;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-main .eq-auth-intro {
+        display: none;
+    }
+}

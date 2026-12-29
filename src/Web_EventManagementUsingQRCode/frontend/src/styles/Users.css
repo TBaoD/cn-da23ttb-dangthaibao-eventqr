@@ -1,0 +1,913 @@
+
+/* ==========================================
+   1. NỘI DUNG TRANG NGƯỜI DÙNG
+========================================== */
+
+.us-content {
+    flex: 1;
+    min-width: 0;
+    padding: 24px;
+    background: #f4f7fc;
+    color: #1e293b;
+}
+
+
+/* ==========================================
+   2. TIÊU ĐỀ TRANG
+========================================== */
+
+.us-page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.us-page-heading h1 {
+    margin: 0 0 8px;
+    color: #1e3a8a;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.us-page-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   3. THANH CÔNG CỤ
+========================================== */
+
+.us-content .users-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    padding: 22px;
+    margin-bottom: 20px;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.us-content .users-toolbar h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 0;
+    color: #1e3a8a;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.us-content .users-toolbar h2 i {
+    color: #2563eb;
+    margin: 0;
+}
+
+.us-content .users-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+/* ==========================================
+   4. THANH TÌM KIẾM
+========================================== */
+
+.us-content .users-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 240px;
+    height: 42px;
+    padding: 0 12px;
+
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.us-content .users-search i {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.us-content .users-search input {
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: #334155;
+    font-size: 13px;
+}
+
+.us-content .users-search input::placeholder {
+    color: #94a3b8;
+}
+
+.us-content .users-search:focus-within {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+/* ==========================================
+   5. BỘ LỌC
+========================================== */
+
+.us-content .users-filter {
+    height: 42px;
+    padding: 0 12px;
+
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    color: #334155;
+    font-size: 13px;
+
+    outline: none;
+    cursor: pointer;
+}
+
+.us-content .users-filter:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+/* ==========================================
+   6. NÚT THÊM NGƯỜI DÙNG
+========================================== */
+
+.us-content .btn-add-user {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 42px;
+    padding: 0 16px;
+
+    background: #2563eb;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+.us-content .btn-add-user:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.us-content .btn-add-user i {
+    font-size: 16px;
+}
+
+
+/* ==========================================
+   7. THÔNG TIN TỔNG QUAN
+========================================== */
+
+.us-content .users-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 16px 20px;
+    margin-bottom: 18px;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    color: #64748b;
+    font-size: 13px;
+}
+
+.us-content .users-summary > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.us-content .users-summary i {
+    color: #2563eb;
+    font-size: 18px;
+}
+
+.us-content .users-summary strong {
+    color: #1e3a8a;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.us-content .users-summary span {
+    color: #64748b;
+}
+
+
+/* ==========================================
+   8. THÔNG BÁO
+========================================== */
+
+.us-content .users-message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 16px;
+    margin-bottom: 18px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.us-content .users-error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border-color: #fecaca;
+}
+
+.us-content .users-success {
+    background: #f0fdf4;
+    color: #15803d;
+    border-color: #bbf7d0;
+}
+
+.us-content .users-message > i {
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.us-content .users-message button {
+    margin-left: auto;
+    padding: 4px;
+
+    border: none;
+    background: transparent;
+    color: inherit;
+
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   9. BẢNG NGƯỜI DÙNG
+========================================== */
+
+.us-content .users-table-container {
+    width: 100%;
+    overflow-x: auto;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.us-content .users-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.us-content .users-table thead {
+    background: #f1f5f9;
+}
+
+.us-content .users-table th {
+    padding: 16px 14px;
+
+    background: #f1f5f9;
+    color: #475569;
+
+    border: none;
+    border-bottom: 1px solid #e2e8f0;
+
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.us-content .users-table td {
+    padding: 16px 14px;
+
+    color: #334155;
+
+    border: none;
+    border-bottom: 1px solid #e2e8f0;
+
+    font-size: 13px;
+    line-height: 1.6;
+    vertical-align: middle;
+}
+
+.us-content .users-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.us-content .users-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+
+/* ==========================================
+   10. TÊN VÀ AVATAR NGƯỜI DÙNG
+========================================== */
+
+.us-content .users-table .user-name {
+    display: table-cell;
+
+    min-width: 180px;
+
+    color: #1e293b;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.us-content .user-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+
+    width: 38px;
+    height: 38px;
+    margin-right: 10px;
+
+    background: #dbeafe;
+    color: #2563eb;
+
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+
+/* ==========================================
+   11. VAI TRÒ NGƯỜI DÙNG
+========================================== */
+
+.us-content .user-role {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 6px 12px;
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* ADMIN */
+
+.us-content .user-role.admin {
+    background: #f3e8ff;
+    color: #7e22ce;
+}
+
+/* ORGANIZER */
+
+.us-content .user-role.organizer {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+/* NGƯỜI THAM GIA */
+
+.us-content .user-role.participant {
+    background: #ccfbf1;
+    color: #0f766e;
+}
+
+
+/* ==========================================
+   12. TRẠNG THÁI TÀI KHOẢN
+========================================== */
+
+.us-content .user-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 12px;
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.us-content .user-status::before {
+    content: "";
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    background: currentColor;
+    border-radius: 50%;
+}
+
+/* HOẠT ĐỘNG */
+
+.us-content .user-status.enabled {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+/* ĐÃ KHÓA */
+
+.us-content .user-status.disabled {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* ==========================================
+   13. NÚT SỬA VÀ XÓA
+========================================== */
+
+.us-content .user-actions {
+    white-space: nowrap;
+}
+
+.us-content .user-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    min-height: 34px;
+    padding: 6px 10px;
+    margin-right: 6px;
+
+    border: 1px solid transparent;
+    border-radius: 7px;
+
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+.us-content .user-actions button i {
+    font-size: 14px;
+}
+
+/* NÚT SỬA */
+
+.us-content .user-edit {
+    background: #fef3c7;
+    color: #b45309;
+    border-color: #fde68a !important;
+}
+
+.us-content .user-edit:hover:not(:disabled) {
+    background: #fde68a;
+}
+
+/* NÚT XÓA */
+
+.us-content .user-delete {
+    background: #fee2e2;
+    color: #dc2626;
+    border-color: #fecaca !important;
+}
+
+.us-content .user-delete:hover:not(:disabled) {
+    background: #fecaca;
+}
+
+
+/* ==========================================
+   14. DANH SÁCH RỖNG
+========================================== */
+
+.us-content .users-table .users-empty {
+    height: 180px;
+    padding: 35px 20px;
+
+    text-align: center;
+    color: #64748b;
+}
+
+.us-content .users-empty i {
+    display: block;
+    margin-bottom: 12px;
+
+    color: #94a3b8;
+    font-size: 34px;
+}
+
+.us-content .users-empty p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   15. MODAL OVERLAY
+========================================== */
+
+.us-content .user-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+    overflow-y: auto;
+
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(3px);
+}
+
+
+/* ==========================================
+   16. MODAL NGƯỜI DÙNG
+========================================== */
+
+.us-content .user-modal {
+    position: relative;
+
+    width: 600px;
+    max-width: 100%;
+    max-height: calc(100dvh - 48px);
+
+    margin: auto;
+    padding: 0;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+
+    overflow-y: auto;
+
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.25);
+}
+
+
+/* ==========================================
+   17. HEADER MODAL
+========================================== */
+
+.us-content .user-modal-header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+
+    padding: 20px 24px;
+    margin: 0;
+
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.us-content .user-modal-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 0;
+    color: #1e3a8a;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.us-content .user-modal-header h3 i {
+    color: #2563eb;
+}
+
+.us-content .user-modal-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    background: #f1f5f9;
+    color: #64748b;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.us-content .user-modal-close:hover {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+
+/* ==========================================
+   18. FORM NGƯỜI DÙNG
+========================================== */
+
+.us-content .user-modal form {
+    padding: 24px 24px 0;
+    margin: 0;
+}
+
+.us-content .user-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 18px;
+}
+
+.us-content .user-form-group label {
+    display: block;
+    margin: 0;
+
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.us-content .user-form-group input,
+.us-content .user-form-group select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 11px 13px;
+
+    background: #ffffff;
+    color: #334155;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+
+    transition: border-color 0.2s,
+                box-shadow 0.2s;
+}
+
+.us-content .user-form-group input::placeholder {
+    color: #94a3b8;
+}
+
+.us-content .user-form-group input:focus,
+.us-content .user-form-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.us-content .user-form-group select {
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   19. GHI CHÚ FORM
+========================================== */
+
+.us-content .user-form-hint {
+    display: block;
+    margin: 0;
+
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   20. FORM HAI CỘT
+========================================== */
+
+.us-content .user-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+
+/* ==========================================
+   21. FOOTER MODAL
+========================================== */
+
+.us-content .user-modal-actions {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+
+    padding: 18px 24px;
+    margin: 8px -24px 0;
+
+    background: #ffffff;
+    border-top: 1px solid #e2e8f0;
+}
+
+.us-content .user-modal-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 42px;
+    padding: 0 20px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* NÚT HỦY */
+
+.us-content .user-btn-cancel {
+    background: #f1f5f9;
+    color: #475569;
+    border-color: #e2e8f0 !important;
+}
+
+.us-content .user-btn-cancel:hover:not(:disabled) {
+    background: #e2e8f0;
+}
+
+/* NÚT LƯU */
+
+.us-content .user-btn-save {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.us-content .user-btn-save:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+
+/* ==========================================
+   22. TRẠNG THÁI DISABLED
+========================================== */
+
+.us-content button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.us-content .user-form-group input:disabled,
+.us-content .user-form-group select:disabled {
+    background: #f1f5f9;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   23. RESPONSIVE
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .us-content .users-actions {
+        width: 100%;
+    }
+
+    .us-content .users-search {
+        flex: 1;
+        min-width: 180px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .us-content {
+        padding: 16px;
+    }
+
+    .us-page-heading h1 {
+        font-size: 23px;
+    }
+
+    .us-content .users-toolbar {
+        padding: 16px;
+    }
+
+    .us-content .users-search {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .us-content .users-filter {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .us-content .users-summary {
+        padding: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .us-content .users-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .us-content .users-search,
+    .us-content .users-filter,
+    .us-content .btn-add-user {
+        width: 100%;
+        flex: none;
+    }
+
+    .us-content .users-summary {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .us-content .user-modal-overlay {
+        padding: 12px;
+    }
+
+    .us-content .user-modal {
+        max-height: calc(100dvh - 24px);
+        border-radius: 10px;
+    }
+
+    .us-content .user-modal-header {
+        padding: 16px;
+    }
+
+    .us-content .user-modal-header h3 {
+        font-size: 17px;
+    }
+
+    .us-content .user-modal form {
+        padding: 16px 16px 0;
+    }
+
+    .us-content .user-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .us-content .user-modal-actions {
+        padding: 14px 16px;
+        margin: 8px -16px 0;
+    }
+}

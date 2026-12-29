@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- Tên ứng dụng -->
+    <string name="app_name">EventQR</string>
+
+    <!-- Màn hình bắt đầu -->
+    <string name="welcome_title">EventQR</string>
+    <string name="welcome_description">Hệ thống đăng ký và quản lý sự kiện</string>
+    <string name="btn_start">Bắt đầu</string>
+
+    <!-- Màn hình đăng nhập -->
+    <string name="login_subtitle">Quản lý sự kiện bằng mã QR</string>
+    <string name="login_title">Đăng nhập</string>
+    <string name="login_welcome">Chào mừng bạn trở lại!</string>
+
+    <string name="email_label">Email</string>
+    <string name="email_hint">Nhập địa chỉ email</string>
+
+    <string name="password_label">Mật khẩu</string>
+    <string name="password_hint">Nhập mật khẩu</string>
+
+    <string name="remember_login">Ghi nhớ đăng nhập</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="register_prompt">Chưa có tài khoản? Đăng ký</string>
+    <string name="qr_symbol">▦</string>
+
+    <!-- Màn hình đăng ký -->
+    <string name="register_subtitle">Tạo tài khoản tham gia sự kiện</string>
+    <string name="register_title">Đăng ký tài khoản</string>
+    <string name="full_name_hint">Nhập họ và tên</string>
+    <string name="phone_hint">Nhập số điện thoại</string>
+    <string name="confirm_password_hint">Xác nhận mật khẩu</string>
+    <string name="register_button">Đăng ký</string>
+    <string name="back_to_login">Đã có tài khoản? Đăng nhập</string>
+
+    <!-- Màn hình trang chủ -->
+    <string name="home_greeting">Xin chào! Khám phá các sự kiện dành cho bạn.</string>
+    <string name="explore_title">Khám phá sự kiện</string>
+    <string name="explore_description">Đăng ký và điểm danh sự kiện nhanh chóng bằng QR Code.</string>
+    <string name="view_events">Xem danh sách sự kiện</string>
+    <string name="quick_features">Chức năng nhanh</string>
+    <string name="registered_events">Sự kiện đã đăng ký</string>
+    <string name="attended_events">Sự kiện đã tham gia</string>
+    <string name="running_events">Sự kiện đang diễn ra</string>
+    <string name="scan_qr">Quét mã QR</string>
+    <string name="profile">Thông tin cá nhân</string>
+    <string name="featured_events">Sự kiện nổi bật</string>
+    <string name="sample_event">Ngày hội công nghệ - Sự kiện mẫu</string>
+
+    <!-- Chức năng nhanh -->
+    <string name="quick_registered">Đã đăng ký</string>
+    <string name="quick_attended">Đã tham gia</string>
+    <string name="quick_running">Đang diễn ra</string>
+    <string name="quick_checkin">Điểm danh QR</string>
+
+    <!-- Thanh điều hướng -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_events">Sự kiện</string>
+    <string name="nav_scan_qr">Quét QR</string>
+    <string name="nav_registered">Đã đăng ký</string>
+    <string name="nav_profile">Cá nhân</string>
+
+    <!-- Thông báo -->
+    <string name="notifications">Thông báo</string>
+    <string name="read_all">Đọc tất cả</string>
+    <string name="no_notifications">Không có thông báo</string>
+
+    <!-- Tài khoản -->
+    <string name="change_password">Đổi mật khẩu</string>
+    <string name="logout">Đăng xuất</string>
+
+    <!-- Trạng thái sự kiện -->
+    <string-array name="event_status_options">
+        <item>Tất cả</item>
+        <item>Sắp diễn ra</item>
+        <item>Đang diễn ra</item>
+        <item>Đã kết thúc</item>
+    </string-array>
+
+    <!-- Trạng thái sự kiện đã đăng ký -->
+    <string-array name="registered_status_options">
+        <item>Tất cả</item>
+        <item>Chưa check-in</item>
+        <item>Đã check-in</item>
+    </string-array>
+
+</resources>
