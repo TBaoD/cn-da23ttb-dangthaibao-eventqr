@@ -1,0 +1,64 @@
+/* LOGO CHÍNH EVENTQR */
+
+.eventqr-logo {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    background: linear-gradient(
+        135deg,
+        #3b82f6,
+        #1d4ed8
+    ) !important;
+
+    color: #ffffff !important;
+    border-radius: 12px !important;
+
+    flex-shrink: 0;
+    box-sizing: border-box;
+
+    padding: 0 !important;
+    margin: 0;
+
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+/* BIỂU TƯỢNG QR */
+
+.eventqr-logo > i {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    font-size: inherit !important;
+    color: #ffffff !important;
+
+    width: auto !important;
+    height: auto !important;
+
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+
+    line-height: 1 !important;
+}
+
+.eventqr-logo > i::before {
+    color: #ffffff !important;
+    line-height: 1 !important;
+}
+
+/* XÓA NỀN LOGO CŨ CỦA FORM */
+
+.login-box .logo-main,
+.register-box .logo-register {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}

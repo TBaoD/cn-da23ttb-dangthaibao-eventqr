@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_event_card">
+
+    <!-- TRẠNG THÁI -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="✓ Đã điểm danh"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#16A34A" />
+
+        <TextView
+            android:id="@+id/txtAttendedEventStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#64748B" />
+
+    </LinearLayout>
+
+    <!-- TÊN SỰ KIỆN -->
+
+    <TextView
+        android:id="@+id/txtAttendedEventName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1E3A8A" />
+
+    <!-- THỜI GIAN SỰ KIỆN -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_nav_events"
+            android:contentDescription="@null" />
+
+        <TextView
+            android:id="@+id/txtAttendedEventDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:textSize="14sp"
+            android:textColor="#475569" />
+
+    </LinearLayout>
+
+    <!-- ĐỊA ĐIỂM -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_location"
+            android:contentDescription="@null" />
+
+        <TextView
+            android:id="@+id/txtAttendedEventLocation"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:textSize="14sp"
+            android:textColor="#475569" />
+
+    </LinearLayout>
+
+    <!-- ĐƯỜNG PHÂN CÁCH -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="12dp"
+        android:background="#E2E8F0" />
+
+    <!-- THỜI GIAN ĐIỂM DANH -->
+
+    <TextView
+        android:id="@+id/txtAttendedCheckinTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="#16A34A" />
+
+    <!-- PHƯƠNG THỨC ĐIỂM DANH -->
+
+    <TextView
+        android:id="@+id/txtAttendedCheckinMethod"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textSize="14sp"
+        android:textColor="#475569" />
+
+    <!-- XEM CHI TIẾT -->
+
+    <Button
+        android:id="@+id/btnAttendedDetails"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="14dp"
+        android:text="Xem chi tiết"
+        android:textSize="14sp"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2563EB" />
+
+</LinearLayout>

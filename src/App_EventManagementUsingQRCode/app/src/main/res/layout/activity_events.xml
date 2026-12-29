@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8FAFC">
+
+    <!-- HEADER -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#1E3A8A">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Danh sách sự kiện"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Khám phá các sự kiện dành cho bạn"
+            android:textSize="14sp"
+            android:textColor="#DBEAFE" />
+
+    </LinearLayout>
+
+    <!-- NỘI DUNG -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TÌM KIẾM -->
+
+        <EditText
+            android:id="@+id/edtSearchEvents"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:hint="Tìm tên hoặc địa điểm..."
+            android:textSize="14sp"
+            android:textColor="#111827"
+            android:textColorHint="#94A3B8"
+            android:inputType="text"
+            android:singleLine="true"
+            android:imeOptions="actionSearch"
+            android:background="@drawable/bg_input" />
+
+        <!-- LỌC TRẠNG THÁI -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:background="@drawable/bg_event_card">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trạng thái:"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#334155" />
+
+            <Spinner
+                android:id="@+id/spinnerStatus"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:entries="@array/event_status_options" />
+
+        </LinearLayout>
+
+        <!-- SỐ LƯỢNG KẾT QUẢ -->
+
+        <TextView
+            android:id="@+id/txtEventCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="10dp"
+            android:text="Tìm thấy 0 sự kiện"
+            android:textColor="#64748B"
+            android:textSize="13sp" />
+
+        <!-- DANH SÁCH SỰ KIỆN -->
+
+        <ListView
+            android:id="@+id/listEvents"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="12dp"
+            android:clipToPadding="false"
+            android:paddingBottom="8dp"
+            android:scrollbars="none" />
+
+        <!-- KHÔNG CÓ KẾT QUẢ -->
+
+        <TextView
+            android:id="@+id/txtEmptyEvents"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Không tìm thấy sự kiện phù hợp"
+            android:textSize="15sp"
+            android:textColor="#64748B"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <!-- NAVBAR DÙNG CHUNG -->
+
+    <include
+        layout="@layout/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="72dp" />
+
+</LinearLayout>

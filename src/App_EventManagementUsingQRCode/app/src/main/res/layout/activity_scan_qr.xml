@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8FAFC">
+
+    <!-- HEADER -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#1E3A8A">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quét mã QR"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Điểm danh tham gia sự kiện"
+            android:textSize="14sp"
+            android:textColor="#DBEAFE" />
+
+    </LinearLayout>
+
+    <!-- NỘI DUNG -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:gravity="center_horizontal">
+
+            <!-- HƯỚNG DẪN QUÉT -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hướng camera về mã QR sự kiện"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#334155"
+                android:gravity="center" />
+
+            <!-- CAMERA QUÉT QR TỰ ĐỘNG -->
+
+            <com.journeyapps.barcodescanner.BarcodeView
+                android:id="@+id/barcodeScanner"
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:layout_marginTop="16dp"
+                android:background="#111827"
+                app:zxing_use_texture_view="true" />
+
+            <!-- CÁC NÚT CHỨC NĂNG -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal">
+
+                <!-- ĐÈN FLASH -->
+
+                <Button
+                    android:id="@+id/btnFlash"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:text="Bật đèn flash"
+                    android:textSize="14sp"
+                    android:textAllCaps="false"
+                    android:textColor="#1E3A8A"
+                    android:backgroundTint="#DBEAFE" />
+
+                <!-- CHỌN FILE ẢNH QR -->
+
+                <Button
+                    android:id="@+id/btnSelectQRImage"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="5dp"
+                    android:text="Chọn ảnh QR"
+                    android:textSize="14sp"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#2563EB" />
+
+            </LinearLayout>
+
+            <!-- TRẠNG THÁI QUÉT -->
+
+            <TextView
+                android:id="@+id/txtScanStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:padding="16dp"
+                android:gravity="center"
+                android:text="Đang chờ nhận diện mã QR..."
+                android:textSize="14sp"
+                android:textColor="#2563EB"
+                android:background="#EFF6FF" />
+
+            <!-- TIẾN TRÌNH XỬ LÝ -->
+
+            <ProgressBar
+                android:id="@+id/progressScan"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginTop="12dp"
+                android:indeterminateTint="#2563EB"
+                android:visibility="gone" />
+
+            <!-- QUÉT LẠI SAU KHI CÓ KẾT QUẢ -->
+
+            <Button
+                android:id="@+id/btnScanAgain"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:text="Quét lại"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2563EB"
+                android:visibility="gone" />
+
+            <!-- HƯỚNG DẪN ĐIỂM DANH -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/bg_event_card">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Hướng dẫn điểm danh"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="#1E3A8A" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="1. Hướng camera về mã QR sự kiện.\n\n2. Hoặc chọn ảnh QR từ điện thoại.\n\n3. Hệ thống tự động xác nhận và trả về kết quả điểm danh."
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="3dp"
+                    android:textColor="#475569" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- NAVBAR DÙNG CHUNG -->
+
+    <include
+        layout="@layout/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="72dp" />
+
+</LinearLayout>

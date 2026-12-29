@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:padding="4dp"
+    android:background="#FFFFFF"
+    android:elevation="6dp">
+
+    <!-- TRANG CHỦ -->
+
+    <Button
+        android:id="@+id/navHome"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_weight="1"
+        android:layout_margin="2dp"
+        android:gravity="center"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:drawableTop="@drawable/ic_nav_home"
+        android:drawablePadding="5dp"
+        android:text="@string/nav_home"
+        android:textSize="11sp"
+        android:singleLine="true"
+        android:textAllCaps="false"
+        android:letterSpacing="0"
+        android:textColor="#64748B"
+        android:backgroundTint="#FFFFFF" />
+
+    <!-- SỰ KIỆN -->
+
+    <Button
+        android:id="@+id/navEvents"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_weight="1"
+        android:layout_margin="2dp"
+        android:gravity="center"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:drawableTop="@drawable/ic_nav_events"
+        android:drawablePadding="5dp"
+        android:text="@string/nav_events"
+        android:textSize="11sp"
+        android:singleLine="true"
+        android:textAllCaps="false"
+        android:letterSpacing="0"
+        android:textColor="#64748B"
+        android:backgroundTint="#FFFFFF" />
+
+    <!-- QUÉT QR -->
+
+    <Button
+        android:id="@+id/navScanQR"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_weight="1"
+        android:layout_margin="2dp"
+        android:gravity="center"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:drawableTop="@drawable/ic_nav_qr"
+        android:drawablePadding="5dp"
+        android:text="@string/nav_scan_qr"
+        android:textSize="11sp"
+        android:singleLine="true"
+        android:textAllCaps="false"
+        android:letterSpacing="0"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2563EB" />
+
+    <!-- SỰ KIỆN ĐÃ ĐĂNG KÝ -->
+
+    <Button
+        android:id="@+id/navRegistered"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_weight="1"
+        android:layout_margin="2dp"
+        android:gravity="center"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:drawableTop="@drawable/ic_nav_registered"
+        android:drawablePadding="5dp"
+        android:text="@string/nav_registered"
+        android:textSize="11sp"
+        android:singleLine="true"
+        android:textAllCaps="false"
+        android:letterSpacing="0"
+        android:textColor="#64748B"
+        android:backgroundTint="#FFFFFF" />
+
+    <!-- CÁ NHÂN -->
+
+    <Button
+        android:id="@+id/navProfile"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_weight="1"
+        android:layout_margin="2dp"
+        android:gravity="center"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:drawableTop="@drawable/ic_nav_profile"
+        android:drawablePadding="5dp"
+        android:text="@string/nav_profile"
+        android:textSize="11sp"
+        android:singleLine="true"
+        android:textAllCaps="false"
+        android:letterSpacing="0"
+        android:textColor="#64748B"
+        android:backgroundTint="#FFFFFF" />
+
+</LinearLayout>
